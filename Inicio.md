@@ -12,10 +12,11 @@ Nota: las aplicacion flatpak necesitan permisos especiales en flatseal para pode
 ![imagen](https://github.com/franmolina/Linux-Mint-Config/assets/11819998/ece38a92-c0cb-494e-97c1-c51fd6187169)
 * Steam: iniciar minimizado > flatpak run com.valvesoftware.Steam -silent
 ## FPS y temperaturas (mangoHud)
-Dar permiso en flatseal a todas las aplicaciones para leer archivo config (/home/darkdragon/.config/MangoHud): Otros archivos > xdg-config/MangoHud:ro
+Dar permiso en flatseal a todas las aplicaciones para leer archivo config (/home/darkdragon/.config/MangoHud y /home/darkdragon/.config/goverlay): Otros archivos > xdg-config/MangoHud:ro
 * flatpak override --user --env=MANGOHUD=1 com.valvesoftware.Steam
 * flatpak override --user --filesystem=xdg-config/MangoHud com.valvesoftware.Steam
 * flatpak override --user --filesystem=xdg-config/MangoHud net.lutris.Lutris
+
 F2 para quitar/poner overlay
 ## Temperaturas
 * watch sensors (lm-sensors)
