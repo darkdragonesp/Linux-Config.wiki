@@ -35,3 +35,12 @@ F2 para quitar/poner overlay
 
 ## Problema mando Bluetooth reconexiones
 La solucion para las desconexiones del mando fue usar el bluetooth 4.0 antiguo en vez del 5.0
+
+## Alt-Tab
+Configurar desde Ventanas
+
+## Teclado > Atajos
+* Flameshot > Imprimir Pantalla 
+* Diodon > Super + V
+* Mostrar la pantalla de seleccion de ventanas > Super + Tab
+* Recorrer las ventanas abiertas > Alt + Tab
