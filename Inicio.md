@@ -46,3 +46,6 @@ Configurar desde Ventanas
 * Diodon > Super + V
 * Mostrar la pantalla de seleccion de ventanas > Super + Tab
 * Recorrer las ventanas abiertas > Alt + Tab
+
+## Steam Link: problema mando no funciona
+ * Si la distribución esta basada en Ubuntu, instalar steam-devices y reiniciar (no usar Steam Input).
