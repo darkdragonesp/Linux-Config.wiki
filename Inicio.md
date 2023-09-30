@@ -19,7 +19,7 @@ Dar permiso en flatseal a todas las aplicaciones para leer archivo config (/home
 * flatpak override --user --filesystem=xdg-config/MangoHud net.lutris.Lutris
 
 Docs: 
-* https://github.com/flathub/org.freedesktop.Platform.VulkanLayer.MangoHud
+* https://github.com/flathub/org.freedesktop.Platform.VulkanLayer.MangoHud > Instalar la flatpak 0.7 o mayor desde temrinal
 * https://github.com/flightlessmango/MangoHud
 
 Si no funciona mangoHud al reiniciar: desisntalar mangohud flatpak, instalar mangohud y goverlay, desde goverlay activar globalmente. Desinstalar goverlay y mangohud. Instalar versión mangohud flatpak.
