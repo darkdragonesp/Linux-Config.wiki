@@ -47,8 +47,8 @@ Docs:
 
 Si no funciona mangoHud al reiniciar: desisntalar mangohud flatpak, instalar mangohud y goverlay, desde goverlay activar globalmente. Desinstalar goverlay y mangohud. Instalar versión mangohud flatpak(version 7 o mas).
 
-F1 activa/desactiva capado a 60fps
-F2 para quitar/poner overlay
+* F1 activa/desactiva capado a 60fps
+* F2 para quitar/poner overlay
 
 ## Automontar Discos con gnome-disks
 * Opciones de montaje para disco secundario, manual, automontar, noatime,nosuid,nodev,nofail,uid=1000
@@ -59,8 +59,6 @@ F2 para quitar/poner overlay
 
 ## Modificar tema GRUB
 * cd /boot/grub/themes/
-* Mover theme a(el punto indica donde estoy ahora mismo) :
-sudo mv /home/darkdragon/Descargas/arch-linux .
-
+* Mover theme a(el punto indica donde estoy ahora mismo) : sudo mv /home/darkdragon/Descargas/arch-linux .
 * Agregar GRUB_THEME=/boot/grub/themes/arch-linux/theme.txt a /etc/default/grub
 * Recompilar grub config: sudo grub-mkconfig -o /boot/grub/grub.cfg
