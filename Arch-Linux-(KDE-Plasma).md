@@ -68,3 +68,11 @@ Si no funciona mangoHud al reiniciar: desisntalar mangohud flatpak, instalar man
 * sudo pacman -S bluez bluez-utils
 * lsmod | grep btusb
 * sudo systemctl enable bluetooth.service
+
+## Updating/maintaining Arch
+
+   * yay- This AUR helper right here is probably my favorite piece of open source software ever written. It works as a wrapper for pacman, meaning once installed you can simply run yay by itself like that and it will your run main pacman update alongside checking your AUR packages. I run yay once a week myself. I can install any Arch package, AUR base core community etc, with yay -S package. It's so simply it seems too good to be true for "Arch."
+
+    * pacnews- Possibly the only truly grueling/annoying task when it comes to Arch. When configuration files change on Arch- in an effort to not undo user changes- it will create pacnew files. For example if I edited pacman.conf, and it gets an update, it may be installed as pacman.conf.pacnew. Pacman will print a message telling you this, "pacman.conf was installed as pacman.conf.pacnew. This is where you'll have to intervene the most on your system probably, and it's nothing. You can look in your desktop's file manager for these files and read them to compare. It's sometimes one or two lines different, or sometimes something irrelevant to you that requires no changing. Look up the package, what you've done to it, and determine what you should do. There are command line programs such as pimdiff and pac merge to handle this for you, but personally I prefer to just edit them as sudo with nano in the terminal. 90% of the time I either just delete it or append the old one if it's just one new line.
+
+    * cache- Old pacman packages store cache overtime. It won't become an issue until it snowballs but you can clear it by using paccache -r or have it done weekly by enabling paccache.timer (which is a systemD service. to enable it, run sudo systemctl enable paccache.timer)
