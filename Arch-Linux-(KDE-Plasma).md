@@ -22,11 +22,11 @@ Nota: las aplicaciones flatpak necesitan permisos especiales en flatseal para po
 * flatpak uninstall <app> --delete--data //Borra tambien datos del usuario
 * flatpak run <app>
 
-## Yay (AUR)
+## Yay (instalador para AUR)
 * git clone https://aur.archlinux.org/yay.git
 * makepkg -si
 
-* yay -S octopi
+* yay -S octopi //Interfaz gráfica para pacman y AUR
 * yay -S steam-devices
 
 * pacman -Syu //Actualiza solo pacman
@@ -62,3 +62,8 @@ Si no funciona mangoHud al reiniciar: desisntalar mangohud flatpak, instalar man
 * Mover theme a(el punto indica donde estoy ahora mismo) : sudo mv /home/darkdragon/Descargas/arch-linux .
 * Agregar GRUB_THEME=/boot/grub/themes/arch-linux/theme.txt a /etc/default/grub
 * Recompilar grub config: sudo grub-mkconfig -o /boot/grub/grub.cfg
+
+## Bluetooth
+* sudo pacman -S bluez bluez-utils
+* lsmod | grep btusb
+* sudo systemctl enable bluetooth.service
