@@ -23,6 +23,7 @@ Nota: las aplicaciones flatpak necesitan permisos especiales en flatseal para po
 * flatpak run <app>
 
 ## Yay (instalador para AUR)
+* sudo pacman -S git base-devel
 * git clone https://aur.archlinux.org/yay.git
 * makepkg -si
 
