@@ -54,9 +54,10 @@ Si no funciona mangoHud al reiniciar: desisntalar mangohud flatpak, instalar man
 ## Automontar Discos con gnome-disks
 * Opciones de montaje para disco secundario, manual, automontar, noatime,nosuid,nodev,nofail,uid=1000
 
-## Steam Link: problema mando no funciona
- * Desactivar codificación por hardware para remote play
- * Instalar steam-devices (AUR) y reiniciar (no usar Steam Input).
+## Steam Link
+ * Iniciar con:  flatpak run --own-name="com.steampowered.PressureVessel.LaunchAlongsideSteam.*" com.valvesoftware.Steam
+ * Pantalla en negro: desactivar codificación por hardware para remote play (causa parpadeos), iniciar sesion en X11
+ * Problema mando no funciona: Instalar steam-devices (AUR) y reiniciar (no usar Steam Input).
 
 ## Modificar tema GRUB
 * cd /boot/grub/themes/
