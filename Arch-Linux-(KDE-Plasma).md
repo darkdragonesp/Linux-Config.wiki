@@ -71,7 +71,8 @@ Si no funciona mangoHud al reiniciar: desisntalar mangohud flatpak, instalar man
  * Iniciar con:  flatpak run --own-name="com.steampowered.PressureVessel.LaunchAlongsideSteam.*" com.valvesoftware.Steam
  * Pantalla en negro: desactivar codificación por hardware para remote play (causa parpadeos), iniciar sesion en X11
  * Problema mando no funciona: Instalar steam-devices (AUR) y reiniciar (no usar Steam Input).
-
+## The Surge 2
+ * Sincronización vertical dejar adaptativa o Sí, sino dejará de funcionar
 ## Modificar tema GRUB
 * cd /boot/grub/themes/
 * Mover theme a(el punto indica donde estoy ahora mismo) : sudo mv /home/darkdragon/Descargas/arch-linux .
