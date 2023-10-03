@@ -1,3 +1,10 @@
+## Mantenimiento
+* sudo pacman -Syu
+* flatpak update
+* flatpak uninstall --unused
+* yay //Actualiza todo incluido pacman
+* yay -Syu --aur //Actualiza solo los AUR
+
 ## Instalación con script
 * archinstall
 * Red copiar conf. de ISO
