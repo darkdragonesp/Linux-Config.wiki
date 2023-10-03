@@ -5,6 +5,7 @@
 * yay //Actualiza todo incluido pacman
 * yay -Syu --aur //Actualiza solo los AUR
 * paccache -d //Revisa si hay paquetes que eliminar
+* paccache -rk 1 //Elimina paquetes de cache instalados dejando la ultima version, también se puede hacer desde Octopi
 * paccache -r //Elimina paquetes de cache
 
 ## Instalación con script
