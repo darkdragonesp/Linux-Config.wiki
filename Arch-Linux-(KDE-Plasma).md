@@ -63,6 +63,10 @@ Si no funciona mangoHud al reiniciar: desisntalar mangohud flatpak, instalar man
 ## Automontar Discos con gnome-disks
 * Opciones de montaje para disco secundario, manual, automontar, noatime,nosuid,nodev,nofail,uid=1000
 
+## Steam
+ * Rutas importantes:
+ ** /home/user/.var/app/com.valvesoftware.Steam/data/Steam/steamapps/compatdata/ //Configuraciones de juegos
+ ** /home/user/.var/app/com.valvesoftware.Steam/data/Steam/steamapps/common/ //Juegos
 ## Steam Link
  * Iniciar con:  flatpak run --own-name="com.steampowered.PressureVessel.LaunchAlongsideSteam.*" com.valvesoftware.Steam
  * Pantalla en negro: desactivar codificación por hardware para remote play (causa parpadeos), iniciar sesion en X11
