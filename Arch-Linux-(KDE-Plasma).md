@@ -8,6 +8,15 @@
 * paccache -rk 1 //Elimina paquetes de cache instalados dejando la ultima version, también se puede hacer desde Octopi
 * paccache -r //Elimina paquetes de cache
 
+* List all installed packages
+pacman -Q
+
+* Identify the unused dependencies
+pacman -Qdt
+
+* Remove the unused dependencies
+sudo pacman -R $(pacman -Qdtq)
+
 ## Instalación con script
 * archinstall
 * Red copiar conf. de ISO
