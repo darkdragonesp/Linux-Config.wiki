@@ -1,1 +1,1 @@
-Welcome to the Linux-Mint-Config wiki!
+Welcome to the Linux-Config wiki!
