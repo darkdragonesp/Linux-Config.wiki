@@ -118,3 +118,10 @@ Si no funciona mangoHud al reiniciar: desisntalar mangohud flatpak, instalar man
     Run sudo pacman -S p7zip and agree (y) to the install. This supports the 7zip archive type.
 
     Run sudo pacman -S unrar and agree (y) to the install. This supports the RAR archive type.
+
+## Tema Arc Dark
+https://www.youtube.com/watch?v=-GbN_sP9QnU
+
+## Pantalla y fuentes
+* Principal: escala 115% . Fuente Ubuntu 12, Fira Code 12, Fira Code Nerd para zsh.
+* TV: escala 175%.
