@@ -106,3 +106,15 @@ Si no funciona mangoHud al reiniciar: desisntalar mangohud flatpak, instalar man
 * echo $SHELL //Revisa que shell estas usando
 * cat /etc/shells //Revisa shells disponibles
 * chsh -s $(which zsh) //Cambia al shell zsh, cerrar sesión
+
+## Fixing Ark's ability to extract RAR and 7z files (Arch Linux y SteamDeck)
+### SteamDeck
+    If you have not done so already, set a system password with the passwd command, in order to run sudo commands. This is not your Steam account password. Write it down or something too.
+
+    Disable read only mode with sudo steamos-readonly disable [From Valve's FAQ](https://help.steampowered.com/en/faqs/view/671A-4453-E8D2-323C). Does exactly what it says.
+
+    Initialize the keyring for pacman with sudo pacman-key --init and then populate the archlinux keys with sudo pacman-key --populate archlinux (this step just tells steamos we trust pacman installs from archlinux, more details [on the Archlinux wiki](https://wiki.archlinux.org/title/Pacman/Package_signing))
+### Arch Linux y SteamDeck
+    Run sudo pacman -S p7zip and agree (y) to the install. This supports the 7zip archive type.
+
+    Run sudo pacman -S unrar and agree (y) to the install. This supports the RAR archive type.
