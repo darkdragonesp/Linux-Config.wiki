@@ -1,3 +1,5 @@
+flatpak list --columns=name,app,runtime,version,branch
+
 * Discord                com.discordapp.Discord          0.0.31    stable       system
 * Flatseal               com.github.tchx84.Flatseal      2.1.0     stable       system
 * Heroic Games Launcher  com.heroicgameslauncher.hgl     v2.9.2    stable       system
