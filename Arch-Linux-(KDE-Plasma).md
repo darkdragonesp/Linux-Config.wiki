@@ -106,7 +106,7 @@ Si no funciona mangoHud al reiniciar: desisntalar mangohud flatpak, instalar man
 * echo $SHELL //Revisa que shell estas usando
 * cat /etc/shells //Revisa shells disponibles
 * chsh -s $(which zsh) //Cambia al shell zsh, cerrar sesión
-
+* https://youtu.be/jigCDmCBX9k
 ## Fixing Ark's ability to extract RAR and 7z files (Arch Linux y SteamDeck)
 ### SteamDeck
     If you have not done so already, set a system password with the passwd command, in order to run sudo commands. This is not your Steam account password. Write it down or something too.
