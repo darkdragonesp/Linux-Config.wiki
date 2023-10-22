@@ -125,3 +125,9 @@ https://www.youtube.com/watch?v=-GbN_sP9QnU
 ## Pantalla y fuentes
 * Principal: escala 115% . Fuente Ubuntu 12, Fira Code 12, Fira Code Nerd para zsh.
 * TV: escala 175%.
+## Freetube
+* Abres https://takeout.google.com/takeout/custom/youtube
+* En "Seleccionar los datos que incluir", haces clic en "Todos los datos de YouTube y YouTube Music incluidos" y seleccionas solo "suscripciones".
+* Creas la exportación y se te baja el archivo zip.
+* Extraes suscripciones.csv del archivo zip.
+* Seleccionas e importas el archivo de arriba.
