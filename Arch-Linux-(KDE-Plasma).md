@@ -131,3 +131,8 @@ https://www.youtube.com/watch?v=-GbN_sP9QnU
 * Creas la exportación y se te baja el archivo zip.
 * Extraes suscripciones.csv del archivo zip.
 * Seleccionas e importas el archivo de arriba.
+
+## Minimizar Elisa al iniciar
+* Clic derecho en el titulo de la ventana de la aplicación
+* Más acciones > Configurar las preferencias especiales de la aplicación
+* Minimizada - Aplicar inicialmente - Sí
