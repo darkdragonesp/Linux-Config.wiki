@@ -77,6 +77,9 @@ Si no funciona mangoHud al reiniciar: desisntalar mangohud flatpak, instalar man
  * Rutas importantes:
  ** /home/user/.var/app/com.valvesoftware.Steam/data/Steam/steamapps/compatdata/ //Configuraciones de juegos
  ** /home/user/.var/app/com.valvesoftware.Steam/data/Steam/steamapps/common/ //Juegos
+ * Aumenta tamaño de la interfaz:
+ ** Flatseal: STEAM_FORCE_DESKTOPUI_SCALING=1.35 (en variables de entorno)
+ ** flatpak override --env=STEAM_FORCE_DESKTOPUI_SCALING=1.35 com.valvesoftware.Steam
 ## Steam Link
  * Iniciar con:  flatpak run --own-name="com.steampowered.PressureVessel.LaunchAlongsideSteam.*" com.valvesoftware.Steam
  * Pantalla en negro: desactivar codificación por hardware para remote play (causa parpadeos), iniciar sesion en X11
