@@ -1,4 +1,5 @@
 ## Mantenimiento
+https://wiki.archlinux.org/title/pacman/Tips_and_tricks
 * sudo pacman -Syu
 * flatpak update
 * flatpak uninstall --unused
