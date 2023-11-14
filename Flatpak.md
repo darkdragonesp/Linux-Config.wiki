@@ -19,3 +19,5 @@ flatpak list --columns=name,app,runtime,version,branch
 * KWalletManager         org.kde.kwalletmanager5         23.08.2   stable       system
 * Okular                 org.kde.okular                  23.08.1   stable       system
 * Telegram Desktop       org.telegram.desktop            4.10.3    stable       system
+* mpv                    io.mpv.Mpv                      0.36.0    stable
+
