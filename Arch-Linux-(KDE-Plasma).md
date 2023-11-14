@@ -140,3 +140,8 @@ https://www.youtube.com/watch?v=-GbN_sP9QnU
 * Clic derecho en el titulo de la ventana de la aplicación
 * Más acciones > Configurar las preferencias especiales de la aplicación
 * Minimizada - Aplicar inicialmente - Sí
+
+## Sistema no inicia tras reinicio después de actualizar: new_root cant fint UUID
+[Can not boot system after upgrade. ERROR: device not * found.](https://bbs.archlinux.org/viewtopic.php?id=289822)
+* Entrar a Arch desde Avanzados > Iniciar con initramfs
+* mkinitcpio -P (regenerar initramfs)
