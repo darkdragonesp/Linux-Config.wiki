@@ -154,3 +154,9 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 * input.conf
 * mpv.conf
 * Instalar anime4k desde AUR
+
+## Antivirus clamav clamtk
+* freshclam
+* clamscan -r -i /home/
+* clamscan --recursive --infected /home/
+* Corregir permisos: chown 1000:1000 /var/lib/clamav && chmod 755 /var/lib/clamav
