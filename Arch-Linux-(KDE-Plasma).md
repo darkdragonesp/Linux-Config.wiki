@@ -160,3 +160,6 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 * clamscan -r -i /home/
 * clamscan --recursive --infected /home/
 * Corregir permisos: chown 1000:1000 /var/lib/clamav && chmod 755 /var/lib/clamav
+
+## Actualizar mirrorlist con Reflector
+* reflector --latest 5 --protocol https --sort rate --save /etc/pacman.d/mirrorlist
