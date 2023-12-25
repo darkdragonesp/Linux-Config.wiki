@@ -148,6 +148,7 @@ https://www.youtube.com/watch?v=-GbN_sP9QnU
 [Can not boot system after upgrade. ERROR: device not * found.](https://bbs.archlinux.org/viewtopic.php?id=289822)
 * Entrar a Arch desde Avanzados > Iniciar con initramfs
 * mkinitcpio -P (regenerar initramfs)
+* https://github.com/anatol/booster
 
 ## MPV (flatpak)
 Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
