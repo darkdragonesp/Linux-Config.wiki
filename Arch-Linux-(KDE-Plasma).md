@@ -1,3 +1,11 @@
+## Chroot
+* https://wiki.archlinux.org/title/Chroot
+* Iniciar desde el live cd de Arch
+* fdisk -l // lsblk (revisar particiones)
+* mount /dev/nvme0n1p2 /mnt (montar root)
+* mount /dev/nvme0n1p1 /mnt/boot (montar boot)
+* mount /dev/nvme0n1p3 /mnt/home (montar home)
+* arch-chroot /mnt
 ## Mantenimiento
 https://wiki.archlinux.org/title/pacman/Tips_and_tricks
 * sudo pacman -Syu
