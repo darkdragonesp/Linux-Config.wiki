@@ -84,6 +84,7 @@ Si no funciona mangoHud al reiniciar: desisntalar mangohud flatpak, instalar man
 
 ## Automontar Discos con gnome-disks
 * Opciones de montaje para disco secundario, manual, automontar, noatime,nosuid,nodev,nofail,uid=1000
+* Si es NTFS: /mnt/DOCUMENTOS auto nosuid,nodev,nofail,x-gvfs-show,uid=1000,gid=1000,dmask=027,fmask=137 0 0
 
 ## Steam
  * Rutas importantes:
