@@ -30,6 +30,7 @@ https://wiki.archlinux.org/title/Pacman/Pacnew_and_Pacsave
 ## Generador de mirrorlist
 https://archlinux.org/mirrorlist/
 ## Instalación con script
+* pacman -S archinstall //Actualiza el script
 * archinstall
 * Red copiar conf. de ISO
 * Particiones: /boot (fat32 512MB), / (ext4 250GB), /home (ext resto)
