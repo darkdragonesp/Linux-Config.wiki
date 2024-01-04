@@ -51,7 +51,7 @@ Nota: las aplicaciones flatpak necesitan permisos especiales en flatseal para po
 * flatpak install <app>
 * flatpak update [app] //Actualzia todos o un flatpak
 * flatpak uninstall <app>
-* flatpak uninstall <app> --delete--data //Borra tambien datos del usuario
+* flatpak uninstall --delete--data <app>//Borra tambien datos del usuario
 * flatpak run <app>
 
 ## Yay (instalador para AUR)
