@@ -19,7 +19,7 @@ https://wiki.archlinux.org/title/pacman/Tips_and_tricks
 
 * List all installed packages
 pacman -Q
-
+* For recursively removing orphans and their configuration files (sudo su): pacman -Qtdq | pacman -Rns -
 * Identify the unused dependencies
 pacman -Qdt
 
