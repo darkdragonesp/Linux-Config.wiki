@@ -47,12 +47,12 @@ https://archlinux.org/mirrorlist/
 Nota: las aplicaciones flatpak necesitan permisos especiales en flatseal para poder escribir en los directorios
 
 * flatpak list
-* flatpak search <app>
-* flatpak install <app>
-* flatpak update [app] //Actualzia todos o un flatpak
-* flatpak uninstall <app>
-* flatpak uninstall --delete-data <app>//Borra tambien datos del usuario
-* flatpak run <app>
+* flatpak search [app]
+* flatpak install [app]
+* flatpak update [app] //Actualiza todos o un flatpak
+* flatpak uninstall [app]
+* flatpak uninstall --delete-data [app]//Borra tambien datos del usuario
+* flatpak run [app]
 
 ## Yay (instalador para AUR)
 * sudo pacman -S git base-devel
