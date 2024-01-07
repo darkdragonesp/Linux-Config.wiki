@@ -42,7 +42,7 @@ https://archlinux.org/mirrorlist/
 * sudo pacman -S flatpak
 * https://flathub.org/
 * Juegos: steam lutris flatseal heroic protonup-qt mangohud(buscar version 7 o mas por terminal) 
-* Multimedia: elisa jdownloader vlc telegram discord bottles fielight krita kompare gwenview okular
+* Multimedia: elisa jdownloader vlc telegram discord bottles filelight krita kompare gwenview > qview okular
 
 Nota: las aplicaciones flatpak necesitan permisos especiales en flatseal para poder escribir en los directorios
 
@@ -53,6 +53,8 @@ Nota: las aplicaciones flatpak necesitan permisos especiales en flatseal para po
 * flatpak uninstall [app]
 * flatpak uninstall --delete-data [app]//Borra tambien datos del usuario
 * flatpak run [app]
+## Flatpak: escala aplicación erronea
+* Desde Flatseal desactivar para la app > Sistema de ventanas Wayland
 
 ## Yay (instalador para AUR)
 * sudo pacman -S git base-devel
