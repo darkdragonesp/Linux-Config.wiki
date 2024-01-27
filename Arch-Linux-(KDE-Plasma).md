@@ -9,6 +9,7 @@
 ## Mantenimiento
 https://wiki.archlinux.org/title/pacman/Tips_and_tricks
 * sudo pacman -Syu
+* sudo pacman -Rscn [app] //Remove app, dependencies, config and backup files
 * flatpak update
 * flatpak uninstall --unused
 * yay //Actualiza todo incluido pacman
