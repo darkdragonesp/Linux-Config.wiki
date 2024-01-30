@@ -178,6 +178,7 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 ## Actualizar mirrorlist con Reflector
 * reflector --latest 5 --protocol https --sort rate --save /etc/pacman.d/mirrorlist
 ## Actualizar keyrings (si no se actualiza en mucho tiempo y da error)
-* pacman -Sy archlinux-keyring && pacman -Su
+* pacman -Sy archlinux-keyring
+* pacman -Syu
 ## Abrir terminal TTY
 * Control + Alt + F2
