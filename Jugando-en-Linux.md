@@ -1,3 +1,7 @@
+## Sunshine && Moonlight
+* Para poder activar cod. HW VA-API instalar [libva-mesa-driver](https://archlinux.org/packages/?name=libva-mesa-driver)
+* https://wiki.archlinux.org/title/AMDGPU#Selecting_the_right_driver
+
 ## Limitar FPS a 60 (si no funciona con MangoHud)
 * Opciones en Steam: vblank_mode=3 %command%
 
