@@ -1,6 +1,16 @@
 ## Sunshine && Moonlight
 * Para poder activar cod. HW VA-API instalar [libva-mesa-driver](https://archlinux.org/packages/?name=libva-mesa-driver)
 * https://wiki.archlinux.org/title/AMDGPU#Selecting_the_right_driver
+* kscreen-doctor -o
+* kscreen-doctor --help
+* // Apaga la TV y pone monitor en modo Deck
+* kscreen-doctor output.DP-1.enable output.DP-1.mode.17 output.HDMI-A-1.disable
+
+* // Apaga la TV y pone monitor en modo HD
+* kscreen-doctor output.DP-1.enable output.DP-1.mode.2 output.HDMI-A-1.disable
+
+* // Vuelve a poner el monitor con su resolucion habitual
+* kscreen-doctor output.DP-1.mode.0
 
 ## Limitar FPS a 60 (si no funciona con MangoHud)
 * Opciones en Steam: vblank_mode=3 %command%
