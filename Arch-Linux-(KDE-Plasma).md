@@ -182,3 +182,5 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 * pacman -Syu
 ## Abrir terminal TTY
 * Control + Alt + F2
+## Firefox aceleracion 3d
+* about:config and make sure gfx.webrender.all and media.ffmpeg.vaapi.enabled are set to true
