@@ -184,6 +184,7 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 * Control + Alt + F2
 ## Firefox aceleracion 3d
 * about:config and make sure gfx.webrender.all and media.ffmpeg.vaapi.enabled are set to true
+* media.ffvpx.enabled en false
 ## DAC
 * pw-metadata -n settings 0 clock.force-rate 96000
 * 44100 48000 96000 192000
