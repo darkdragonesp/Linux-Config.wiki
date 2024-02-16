@@ -28,8 +28,7 @@ pacman -Qdt
 sudo pacman -R $(pacman -Qdtq)
 ## Pacnew y pacsave
 * https://wiki.archlinux.org/title/Pacman/Pacnew_and_Pacsave
-* DIFFPROG=kompare pacdiff -b --sudo
-* -b crea backups con .bak
+* DIFFPROG=kompare pacdiff --backup --sudo
 ## Generador de mirrorlist
 https://archlinux.org/mirrorlist/
 ## Instalación con script
