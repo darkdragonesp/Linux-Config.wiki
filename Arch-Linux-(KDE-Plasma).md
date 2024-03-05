@@ -189,3 +189,11 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 * pw-metadata -n settings 0 clock.force-rate 96000
 * 44100 48000 96000 192000
 * https://wiki.archlinux.org/title/PipeWire
+## Evitar flatpak se actualice
+* Prevent updates to a runtime or application
+* To prevent automatic and manual updates to a runtime or application, use the flatpak mask command:
+* $ flatpak mask name
+* flatpak mask net.retrodeck.retrodeck
+* This also prevents selective upgrades and downgrades.
+* To reverse the mask and re-enable updates, use flatpak mask --remove:
+* $ flatpak mask --remove name
