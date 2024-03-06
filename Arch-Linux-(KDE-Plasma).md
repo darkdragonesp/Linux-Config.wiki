@@ -197,3 +197,7 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 * This also prevents selective upgrades and downgrades.
 * To reverse the mask and re-enable updates, use flatpak mask --remove:
 * $ flatpak mask --remove name
+## Backup flatpak
+*flatpak build-bundle /var/lib/flatpak/repo org.yuzu_emu.yuzu.flatpak org.yuzu_emu.yuzu stable
+*flatpak build-bundle /var/lib/flatpak/repo org.citra_emu.citra.flatpak org.citra_emu.citra stable
+* https://docs.flatpak.org/en/latest/single-file-bundles.html
