@@ -200,3 +200,5 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 ## Backup flatpak
 * flatpak build-bundle /var/lib/flatpak/repo net.retrodeck.retrodeck.flatpak net.retrodeck.retrodeck stable
 * https://docs.flatpak.org/en/latest/single-file-bundles.html
+## Cubo 3D/ Cube
+* Instalar qt6-quick3d
