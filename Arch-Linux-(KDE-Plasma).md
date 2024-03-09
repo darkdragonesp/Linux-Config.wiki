@@ -182,7 +182,8 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 * pacman -Sy archlinux-keyring
 * pacman -Syu
 ## Abrir terminal TTY
-* Control + Alt + F2
+* Control + Alt + F3
+* Volver a GUI: Control + Alt + F1
 ## Firefox aceleracion 3d
 * about:config and make sure gfx.webrender.all and media.ffmpeg.vaapi.enabled are set to true
 ## DAC
