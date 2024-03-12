@@ -164,12 +164,13 @@ https://www.youtube.com/watch?v=-GbN_sP9QnU
 * mkinitcpio -P (regenerar initramfs)
 * https://github.com/anatol/booster
 
-## MPV (flatpak)
+## MPV (flatpak > repo)
 Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 * input.conf
 * mpv.conf
 * Instalar anime4k desde AUR
-
+* https://github.com/spxak1/weywot/blob/main/guides/easy_mpv_video.md
+* yt-dlp para poder ver youtube u otros en terminal mpv url
 ## Antivirus clamav clamtk
 * freshclam
 * clamscan -r -i /home/
