@@ -212,3 +212,7 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 * Montar manualmente: rclone mount -v --allow-non-empty mega: /mnt/DATOS/MEGA
 * Configurar ludusavi con subcarpeta: /mnt/DATOS/MEGA/SaveGames
 * /usr/bin/rclone
+* En SteamDeck:
+* sudo steamos-readonly disable
+* sudo -v ; curl https://rclone.org/install.sh | sudo bash
+* sudo steamos-readonly enable
