@@ -204,3 +204,11 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 * https://docs.flatpak.org/en/latest/single-file-bundles.html
 ## Cubo 3D/ Cube
 * Instalar qt6-quick3d
+## Ludusavi Gamesaves Cloud
+* https://github.com/mtkennerly/ludusavi
+* https://github.com/rclone/rclone
+* Instalar ludusavi y rclone
+* rclone config > mega, user, pass, folder
+* Montar manualmente: rclone mount -v --allow-non-empty mega: /mnt/DATOS/MEGA
+* Configurar ludusavi con subcarpeta: /mnt/DATOS/MEGA/SaveGames
+* /usr/bin/rclone
