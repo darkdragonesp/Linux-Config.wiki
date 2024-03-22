@@ -216,3 +216,5 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 * sudo steamos-readonly disable
 * sudo -v ; curl https://rclone.org/install.sh | sudo bash
 * sudo steamos-readonly enable
+## Bluetooth no enciende al encender el PC
+* Revisar ~/.config/bluedevilglobalrc que este el adaptador en true
