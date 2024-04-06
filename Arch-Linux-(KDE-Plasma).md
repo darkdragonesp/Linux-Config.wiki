@@ -38,7 +38,7 @@ https://archlinux.org/mirrorlist/
 * pacman -S archinstall //Actualiza el script
 * archinstall
 * Red copiar conf. de ISO
-* Particiones: /boot (fat32 512MB), / (ext4 250GB), /home (ext resto)
+* Particiones: /boot (fat32 512MB), / (ext4 120GB), /home (ext resto)
 
 ## Arreglar tienda Discover: 
 * sudo pacman -S packagekit-qt5
