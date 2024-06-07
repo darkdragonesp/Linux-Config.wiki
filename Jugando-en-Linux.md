@@ -14,7 +14,7 @@
 
 ## Limitar FPS a 60 (si no funciona con MangoHud)
 * Opciones en Steam: vblank_mode=3 %command%
-
+*  MANGOHUD_CONFIG="fps_limit=60,no_display" mangohud %command% 
 ## The Surge 2 Proton 8.0-4
 * Al poner sincronización deshabilitado no inicia el juego, si se llega a guardar, eliminar ficheros de configuración.
 
