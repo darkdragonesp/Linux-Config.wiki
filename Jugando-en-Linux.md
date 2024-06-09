@@ -17,7 +17,7 @@
 *  MANGOHUD_CONFIG="fps_limit=60,no_display" mangohud %command% 
 ## The Surge 2 Proton 8.0-4
 * Al poner sincronización deshabilitado no inicia el juego, si se llega a guardar, eliminar ficheros de configuración.
-
+* Mejorar rendimiento: gamemoderun %command%
 ## Brotato GE-Proton 8-11 > Proton Experimental
 * Modificar carpeta de savegames (enlace):
 `ln -s "${HOME}/.var/app/com.valvesoftware.Steam/.local/share/Steam/steamapps/compatdata/1942280/pfx/drive_c/users/steamuser/Application Data/Brotato/" "${HOME}/.var/app/com.valvesoftware.Steam/.local/share/Brotato"`
