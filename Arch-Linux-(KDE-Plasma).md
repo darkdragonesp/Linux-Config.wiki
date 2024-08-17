@@ -233,3 +233,6 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 * SteamDeck > undo > kscreen-doctor output.DP-1.mode.0
 * Command > steam steam://open/gamepadui
 * Image > steam.png
+## Reiniciar Plasma si no responde
+* killall plasmashell
+* kstart plasmashell 
