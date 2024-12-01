@@ -223,6 +223,7 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 ## Bluetooth no enciende al encender el PC
 * Revisar ~/.config/bluedevilglobalrc que este el adaptador en true
 ## Sunshine
+* kscreen-doctor --outputs
 * Audio/Video > Adapter Name > /dev/dri/renderD128
 * TV > do > kscreen-doctor output.DP-1.enable output.DP-1.mode.2 output.HDMI-A-1.disable
 * TV > undo > kscreen-doctor output.DP-1.mode.0
