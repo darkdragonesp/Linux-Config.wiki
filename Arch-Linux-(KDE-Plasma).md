@@ -225,12 +225,12 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 ## Sunshine
 * kscreen-doctor --outputs
 * Audio/Video > Adapter Name > /dev/dri/renderD128
-* TV > do > kscreen-doctor output.DP-1.enable output.DP-1.mode.2 output.HDMI-A-1.disable
+* TV > do > kscreen-doctor output.DP-1.enable output.DP-1.mode.3 output.HDMI-A-1.disable
 * TV > undo > kscreen-doctor output.DP-1.mode.0
 * Command > steam steam://open/gamepadui
 * Image > desktop.png
 * Audio/Video > Adapter Name > /dev/dri/renderD128
-* SteamDeck > do > kscreen-doctor output.DP-1.enable output.DP-1.mode.17 output.HDMI-A-1.disable
+* SteamDeck > do > kscreen-doctor output.DP-1.enable output.DP-1.mode.18 output.HDMI-A-1.disable
 * SteamDeck > undo > kscreen-doctor output.DP-1.mode.0
 * Command > steam steam://open/gamepadui
 * Image > steam.png
