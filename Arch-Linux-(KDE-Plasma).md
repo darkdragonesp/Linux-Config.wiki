@@ -47,6 +47,7 @@ https://archlinux.org/mirrorlist/
 * sudo pacman -S flatpak
 * https://flathub.org/
 * Juegos: steam lutris flatseal heroic protonup-qt mangohud(buscar version 7 o mas por terminal) 
+* Para Heroic runtime/org.freedesktop.Platform.VulkanLayer.gamescope/x86_64/23.08
 * Multimedia: elisa jdownloader vlc telegram discord bottles filelight krita kompare gwenview > qview okular
 
 Nota: las aplicaciones flatpak necesitan permisos especiales en flatseal para poder escribir en los directorios
