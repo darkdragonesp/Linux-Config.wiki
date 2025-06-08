@@ -113,6 +113,7 @@ plasma6-wallpapers-wallpaper-engine-git
 qview
 yay
 
+
 darkdragon ~ 
  comm -23 <(pacman -Qe | cut -d' ' -f1 | sort) <(pacman -Qm | cut -d' ' -f1 | sort)
 7zip
@@ -146,12 +147,10 @@ gparted
 gpodder
 grub
 gst-plugin-pipewire
-hblock
-htop
-imagemagick
 iwd
 kate
 kcalc
+kdeconnect
 konsole
 ktorrent
 kvantum
@@ -162,6 +161,7 @@ linux-firmware
 meld
 micro
 mpv
+mpv-mpris
 ntfs-3g
 okular
 openbsd-netcat
@@ -195,9 +195,11 @@ wl-clipboard
 wpa_supplicant
 xdg-utils
 yazi
+yt-dlp
 zram-generator
 zsh
 zsh-autosuggestions
 zsh-syntax-highlighting
+
 
 
