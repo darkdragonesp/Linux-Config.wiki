@@ -242,3 +242,5 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 * for archivo in *.opus; do ffmpeg -i "$archivo" -vn -ar 44100 -ac 2 -b:a 192k "${archivo%.opus}.mp3"; done; for archivo in *.m4a; do ffmpeg -i "$archivo" -vn -ar 44100 -ac 2 -b:a 192k "${archivo%.m4a}.mp3"; done
 ## Hblock
 * Seguridad
+## Copiar recursiva
+* cp -avr /mnt/DOCUMENTOS/ /run/media/darkdragon/
