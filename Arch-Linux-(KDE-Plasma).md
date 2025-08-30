@@ -176,6 +176,9 @@ Configuración personalizada en /home/darkdragon/.var/app/io.mpv.Mpv/config/mpv/
 * Instalar anime4k desde AUR
 * https://github.com/spxak1/weywot/blob/main/guides/easy_mpv_video.md
 * yt-dlp para poder ver youtube u otros en terminal mpv url
+## Flatpak freetube + native mpv
+* Flatseal > Freetube > Session Buss > Talk > + org.freedesktop.Flatpak
+* Freetube external reproductor> mpv; Ruta alternativa: flatpak-spawn; Comandos: --hosts  y  /usr/bin/mpv (por separado, usar which para localizar mpv > which mpv)
 ## Antivirus clamav clamtk
 * freshclam
 * clamscan -r -i /home/
