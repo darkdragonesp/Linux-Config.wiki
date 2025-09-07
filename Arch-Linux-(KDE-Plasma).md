@@ -40,9 +40,6 @@ https://archlinux.org/mirrorlist/
 * Red copiar conf. de ISO
 * Particiones: /boot (fat32 512MB), / (ext4 120GB), /home (ext resto)
 
-## Arreglar tienda Discover: 
-* sudo pacman -S packagekit-qt5
-
 ## Flatpak
 * sudo pacman -S flatpak
 * https://flathub.org/
