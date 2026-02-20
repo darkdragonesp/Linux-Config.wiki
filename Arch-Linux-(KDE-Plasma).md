@@ -1,3 +1,7 @@
+## Iniciar KDE Plasma desde termina
+* startplasma-wayland o alias plasma
+## Iniciar servicio login Plasma KDE 6.6
+* systemctl enable plasmalogin
 ## Chroot
 * https://wiki.archlinux.org/title/Chroot
 * Iniciar desde el live cd de Arch
