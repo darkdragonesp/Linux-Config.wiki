@@ -20,4 +20,5 @@ org.jdownloader.JDownloader
 org.ryujinx.Ryujinx
 org.yuzu_emu.yuzu
 
-
+* flatpak override --user --socket=wayland com.github.tchx84.Flatseal
+* flatpak override --user --socket=wayland io.github.flattool.Warehouse
